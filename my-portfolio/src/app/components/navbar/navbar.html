@@ -1,0 +1,28 @@
+<nav class="navbar" [class.scrolled]="isMenuOpen">
+  <div class="navbar-container">
+    <!-- Logo Section -->
+    <div class="navbar-logo">
+      <span class="logo-icon">💻</span>
+      <a href="#home" class="logo-text">Induwara</a>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <div class="hamburger" [class.active]="isMenuOpen" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Navigation Menu -->
+    <ul class="navbar-menu" [class.active]="isMenuOpen">
+      <li *ngFor="let item of navItems" 
+          (click)="closeMenu()">
+        <a [href]="item.url" 
+           [class.active]="activeLink === item.name.toLowerCase()"
+           (click)="setActiveLink(item.name.toLowerCase())">
+          {{ item.name }}
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>

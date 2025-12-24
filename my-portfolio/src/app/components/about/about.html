@@ -1,0 +1,26 @@
+<section id="about" class="about-section">
+  <div class="about-container">
+    <h2 class="section-title">About Me</h2>
+    
+    <div class="about-content">
+      <div class="about-text">
+        <p>{{ aboutText }}</p>
+      </div>
+
+      <div class="education-section">
+        <h3>Education</h3>
+        <div class="education-list">
+          <div *ngFor="let edu of education" class="education-item">
+            <div class="education-header">
+              <h4 class="degree">{{ edu.degree }}</h4>
+              <span class="year">{{ edu.year }}</span>
+            </div>
+            <p class="field">{{ edu.field }}</p>
+            <p class="institution">{{ edu.institution }}</p>
+            <p class="details" *ngIf="edu.details">{{ edu.details }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

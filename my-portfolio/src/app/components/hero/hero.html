@@ -1,0 +1,53 @@
+<section class="hero-section">
+  <img src="./components/hero/Frame 4.png" alt="Hero Background" class="hero-bg-image">
+  
+  <div class="hero-overlay"></div>
+  
+  <div class="hero-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1 class="hero-title">
+        Hi, I'm <span class="name-highlight">{{ title }}</span>
+      </h1>
+      
+      <h2 class="hero-subtitle">{{ subtitle }}</h2>
+      
+      <p class="hero-description">{{ description }}</p>
+
+      <div class="hero-buttons">
+        <button class="btn btn-primary" (click)="scrollToProjects()">
+          View My Work
+          <span class="arrow">→</span>
+        </button>
+        <a href="#contact" class="btn btn-secondary">
+          Get In Touch
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-illustration">
+      <div class="code-block">
+        <div class="code-line"><span class="code-keyword">const</span> developer = <span class="code-string">'Induwara'</span></div>
+        <div class="code-line"><span class="code-keyword">let</span> skills = [<span class="code-string">'Angular'</span>, <span class="code-string">'TypeScript'</span>, ...]</div>
+        <div class="code-line"><span class="code-keyword">function</span> buildAwesome() {</div>
+        <div class="code-line indent"><span class="code-keyword">return</span> <span class="code-string">'Web Applications'</span></div>
+        <div class="code-line">}</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <span>Scroll to explore</span>
+    <div class="scroll-arrow">
+      <span></span>
+    </div>
+  </div>
+</section>

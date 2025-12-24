@@ -1,0 +1,12 @@
+/* Target the body to cover the entire page */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa; /* Replace with your preferred color */
+  
+  /* Ensure the background covers at least the full height of the screen */
+  min-height: 100vh;
+  
+  /* Optional: Set a default font for the whole site */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}/* You can add global styles to this file, and also import other style files */

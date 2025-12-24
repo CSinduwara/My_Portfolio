@@ -1,0 +1,25 @@
+<section id="projects" class="projects-section">
+  <div class="projects-container">
+    <h2 class="section-title">My Projects</h2>
+    
+    <div class="projects-grid">
+      <div *ngFor="let project of projects" class="project-card" [class.featured]="project.featured">
+        <div class="project-content">
+          <h3 class="project-title">{{ project.title }}</h3>
+          <p class="project-description">{{ project.description }}</p>
+          
+          <div class="technologies">
+            <span *ngFor="let tech of project.technologies" class="tech-badge">
+              {{ tech }}
+            </span>
+          </div>
+          
+          <a [href]="project.link" class="project-link">
+            View Project
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

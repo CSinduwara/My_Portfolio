@@ -1,0 +1,60 @@
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Main Footer Content -->
+    <div class="footer-content">
+      <!-- Brand Section -->
+      <div class="footer-section">
+        <h3 class="footer-brand">Your Name</h3>
+        <p class="footer-tagline">Full Stack Web Developer | Creative Problem Solver</p>
+        <p class="footer-description">
+          Building modern, responsive web applications with passion and precision.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h4 class="footer-title">Quick Links</h4>
+        <nav class="footer-nav">
+          <a *ngFor="let link of navLinks" [href]="link.url" class="footer-link">
+            {{ link.name }}
+          </a>
+        </nav>
+      </div>
+
+      <!-- Skills -->
+      <div class="footer-section">
+        <h4 class="footer-title">Skills</h4>
+        <div class="skills-list">
+          <span *ngFor="let skill of skills" class="skill-tag">
+            {{ skill }}
+          </span>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="footer-section">
+        <h4 class="footer-title">Follow Me</h4>
+        <div class="footer-socials">
+          <a *ngFor="let social of socialLinks"
+             [href]="social.url"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="footer-social-icon"
+             [title]="social.name">
+            {{ social.icon }}
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p class="footer-credit">
+        &copy; {{ currentYear }} Your Name. All rights reserved.
+      </p>
+      <p class="footer-attribution">
+        Designed & Developed with <span class="heart">❤️</span> by Induwara
+      </p>
+    </div>
+  </div>
+</footer>
